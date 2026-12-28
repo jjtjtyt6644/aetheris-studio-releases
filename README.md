@@ -31,4 +31,4 @@ Aetheris looks for new versions here, downloads them in the background, and chec
 
 To remove it, use Installed apps in Windows. Your videos and settings stay unless you tick the box to delete them.
 
-This repo holds downloads only, no source code. Aetheris is built on [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (MIT). Licences for everything included are in `THIRD-PARTY-NOTICES.txt` in the install folder.
+This repo holds downloads only, no source code. Licences for everything included are in `THIRD-PARTY-NOTICES.txt` in the install folder.
